@@ -12,7 +12,7 @@
 - [기능 명세](기능명세)
 - [API 명세](API-명세)
 - [기록](기록)
-  + [@NotNull vs @Column(nullable = false)의 차이](차이)
+  + [@NotNull vs @Column(nullable = false)의 차이](@NotNull-vs-@Column(nullable-=-false)의-차이)
   + [Bean 순환 참조 문제](순환참조)
   + [JPA DB 매핑에 관하여](JPA)
 - [회고](회고)

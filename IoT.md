@@ -2,10 +2,8 @@
 
 ## Device
 
-- Raspberry Pi (4 Model B Rev 1.2)
-- Arduino (UNO R3)
-- 초음파 센서
-- Web Cam
+- Raspberry Pi (4 Model B Rev 1.2) - Web Cam 2개
+- Arduino (UNO R3) - 초음파 센서
 
 ## 냉장고 Mock
 <img src="https://github.com/SSAFY-DANGO/wiki/assets/48426244/d4566bd7-8379-41db-9058-631a19bce0e5" width="270" height="480" />

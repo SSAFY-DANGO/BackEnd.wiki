@@ -17,6 +17,7 @@
 ![IoT-Flow Chart](https://github.com/SSAFY-DANGO/wiki/assets/48426244/82f1b181-aa98-476f-bdf8-bafe63bcb8c3)
 
 ## Arduino
+<img src="https://github.com/SSAFY-DANGO/BackEnd/assets/48426244/01362b13-67e6-45ac-a2d5-6c1202ce6d05" width="325" height="219" />
 
 ### 초음파 센서
 

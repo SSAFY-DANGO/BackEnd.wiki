@@ -20,9 +20,9 @@ git 컨벤션부터 시작하여 네이밍 컨벤션까지 코드 컨벤션을 �
 ## [사용기술상세](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%82%AC%EC%9A%A9%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
 해당 기술들을 사용한 이유를 간략하게 담고, 인프라/AI/IoT 로 나누어 세부사항을 작성하였습니다.
 
-### [인프라](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC)
-### [AI](https://github.com/SSAFY-DANGO/BackEnd/wiki/AI)
-### [IoT](https://github.com/SSAFY-DANGO/BackEnd/wiki/IoT)
+- [인프라](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC)
+- [AI](https://github.com/SSAFY-DANGO/BackEnd/wiki/AI)
+- [IoT](https://github.com/SSAFY-DANGO/BackEnd/wiki/IoT)
 
 ## [기능명세](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
 구현하고자한 기능에 대한 명세를 담았습니다.

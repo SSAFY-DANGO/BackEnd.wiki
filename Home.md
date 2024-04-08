@@ -5,7 +5,7 @@
 프로젝트에 대한 간략한 개요를 담았습니다.
 
 ## [시연영상](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81)
-시연영상을 페이지입니다.
+시연영상을 담은 페이지입니다.
 
 ## [컨벤션](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 프로젝트를 진행하면서 지키고자 노력했던 각종 컨벤션을 작성한 문서입니다.

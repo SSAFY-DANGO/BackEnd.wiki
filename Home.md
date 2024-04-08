@@ -4,6 +4,9 @@
 ## [프로젝트 개요](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EA%B0%9C%EC%9A%94)
 프로젝트에 대한 간략한 개요를 담았습니다.
 
+## [프로젝트 구조](https://github.com/SSAFY-DANGO/BackEnd/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
+프로젝트의 백엔드 / 프론트엔드 구조입니다.
+
 ## [시연영상](https://github.com/SSAFY-DANGO/BackEnd/wiki/%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81)
 시연영상을 담은 페이지입니다.
 

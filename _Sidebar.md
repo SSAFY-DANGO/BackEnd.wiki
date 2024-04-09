@@ -3,7 +3,7 @@
 # [🏠Home](https://github.com/SSAFY-DANGO/BackEnd/wiki) 
 
 - [개요](개요)
-- [프로젝트 구조](프로젝트 구조)
+- [프로젝트 구조](https://github.com/SSAFY-DANGO/BackEnd/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 - [시연영상](시연영상)
 - [컨벤션](컨벤션)
 - [백엔드 개발 규칙](백엔드-개발-규칙)

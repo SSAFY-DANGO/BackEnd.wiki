@@ -13,7 +13,8 @@
 
 ### Labeling 작업
 
-![image](https://github.com/SSAFY-DANGO/wiki/assets/42714724/b767ddc8-f417-4449-876e-2c03eac91e0e)
+![image](https://github.com/SSAFY-DANGO/BackEnd/assets/42714724/3e7f1024-7545-4b95-bae3-8fc482f7479d)
+
 
 900여장의 사진을 직접 라벨링하여 학습시켰고 다음과 같이 라벨링 하여 학습시켰습니다.
 
